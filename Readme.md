@@ -3,6 +3,8 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/salmanzafar/laravel-mqtt.svg)](https://packagist.org/packages/salmanzafar/laravel-mqtt)
 [![Total Downloads](https://img.shields.io/packagist/dt/salmanzafar/laravel-mqtt.svg)](https://packagist.org/packages/salmanzafar/laravel-mqtt)
 [![Tests](https://github.com/salmanzafar949/MQTT-Laravel/actions/workflows/tests.yml/badge.svg)](https://github.com/salmanzafar949/MQTT-Laravel/actions/workflows/tests.yml)
+[![Quality](https://github.com/salmanzafar949/MQTT-Laravel/actions/workflows/quality.yml/badge.svg)](https://github.com/salmanzafar949/MQTT-Laravel/actions/workflows/quality.yml)
+[![PHP Version](https://img.shields.io/packagist/dependency-v/salmanzafar/laravel-mqtt/php.svg)](https://packagist.org/packages/salmanzafar/laravel-mqtt)
 [![License](https://img.shields.io/packagist/l/salmanzafar/laravel-mqtt.svg)](LICENSE)
 
 A simple Laravel library to connect, publish and subscribe to an MQTT broker.
@@ -14,6 +16,10 @@ application is available in the
 
 > **Upgrading from v3?** See [docs/UPGRADING-v4.md](docs/UPGRADING-v4.md). v3.x is
 > still available unchanged for PHP 7.2+.
+
+> **Using [Laravel for Rust](https://laravel.com/rust)?** The same package is available as
+> [`laravel-mqtt-rs`](https://crates.io/crates/laravel-mqtt-rs)
+> ([GitHub](https://github.com/salmanzafar949/laravel-mqtt-rs)), with MQTT 5 support.
 
 ## Table of contents
 
